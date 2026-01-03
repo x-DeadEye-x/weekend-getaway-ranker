@@ -1,0 +1,33 @@
+============================================================
+              WEEKEND GETAWAY RANKER – SAMPLE OUTPUT
+============================================================
+
+Source City: Mumbai
+------------------------------------------------------------
+Rank | Destination     | State           | Distance (km) | Rating | Popularity | Score
+------------------------------------------------------------
+1    | Lonavala        | Maharashtra     | 83.10         | 4.5    | 850        | 0.89
+2    | Mahabaleshwar   | Maharashtra     | 263.40        | 4.6    | 900        | 0.85
+
+
+Source City: Delhi
+------------------------------------------------------------
+Rank | Destination     | State           | Distance (km) | Rating | Popularity | Score
+------------------------------------------------------------
+1    | Agra            | Uttar Pradesh   | 233.00        | 4.6    | 1500       | 0.91
+2    | Jaipur          | Rajasthan       | 281.00        | 4.7    | 1200       | 0.88
+
+
+Source City: Bangalore
+------------------------------------------------------------
+Rank | Destination     | State           | Distance (km) | Rating | Popularity | Score
+------------------------------------------------------------
+1    | Ooty            | Tamil Nadu      | 271.00        | 4.5    | 1400       | 0.90
+
+============================================================
+Notes:
+• Rankings are based on a weighted score combining distance,
+  rating, and popularity.
+• Only destinations within 500 km are considered
+  weekend-friendly.
+============================================================
